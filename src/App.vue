@@ -4,7 +4,7 @@
 
 <template>
   <div>
-    ls test githubpage
+    ls test githubpage 🌟
   </div>
 </template>
 
